@@ -1,0 +1,2307 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Guías de programación en Java 21 publicadas como libro digital con MkDocs.">
+      
+      
+        <meta name="author" content="UPeU">
+      
+      
+      
+        <link rel="prev" href="../../silabo_fp_2026_2/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>1 Algoritmos y datos - Fundamentos de Programación - Libro digital</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#s1-algoritmos-y-datos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../.." title="Fundamentos de Programación - Libro digital" class="md-header__button md-logo" aria-label="Fundamentos de Programación - Libro digital" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Fundamentos de Programación - Libro digital
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1 Algoritmos y datos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="amber"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Fundamentos de Programación - Libro digital" class="md-nav__button md-logo" aria-label="Fundamentos de Programación - Libro digital" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Fundamentos de Programación - Libro digital
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../plan-trabajo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plan de trabajo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Sello
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto Sello
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../proyecto-sello/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guía del proyecto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sílabos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sílabos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../silabo_fp_2026_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sílabo 2026-1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../silabo_fp_2026_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sílabo 2026-2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Estructuras secuenciales y condicionales
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    1. Estructuras secuenciales y condicionales
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 Algoritmos y datos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 Algoritmos y datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introducción
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Introducción">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-contexto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Contexto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-indice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Índice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-proposito-de-aprendizaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Propósito de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-producto-de-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Producto de sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-metodologia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Metodología
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#16-motivacion-de-la-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 Motivación de la sesión
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.6 Motivación de la sesión">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#161-caso-la-primera-ficha-de-un-dato-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.1 Caso: la primera ficha de un dato real
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#17-ubicacion-en-el-curso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7 Ubicación en el curso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-explica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Explica
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Explica">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-algoritmos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Algoritmos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-estructura-basica-entrada-proceso-salida" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Estructura básica: Entrada-Proceso-Salida
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-representacion-de-algoritmos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Representación de algoritmos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-datos-y-tipos-de-datos-en-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Datos y tipos de datos en Java
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-variables-y-constantes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Variables y constantes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26-metodologia-para-resolver-problemas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 Metodología para resolver problemas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-aplica-actividad-practica-guiada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Aplica: actividad práctica guiada
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Aplica: actividad práctica guiada">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-instalar-y-verificar-java-21-lts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Instalar y verificar Java 21 LTS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-instalar-vs-code-editor-recomendado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Instalar VS Code (editor recomendado)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-compilar-y-ejecutar-el-primer-programa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Compilar y ejecutar el primer programa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-leer-datos-por-teclado-con-scanner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Leer datos por teclado con Scanner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-ejercicio-1-ficha-de-postulante-con-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Ejercicio 1: Ficha de postulante con variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-ejercicio-2-ficha-de-producto-con-datos-ingresados-por-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Ejercicio 2: Ficha de producto con datos ingresados por teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-ejercicio-3-codigo-de-postulante-con-formato-exacto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 Ejercicio 3: Código de postulante con formato exacto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-crea-actividad-autonoma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Crea: actividad autónoma
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Crea: actividad autónoma">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-plantilla-de-evidencia-individual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Plantilla de evidencia individual
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.1 Plantilla de evidencia individual">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#411-datos-del-estudiante" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.1 Datos del estudiante
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#412-trabajo-autonomo-realizado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.2 Trabajo autónomo realizado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#413-evidencia-tecnica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.3 Evidencia técnica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#414-error-o-hallazgo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.4 Error o hallazgo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#415-reflexion-tecnica-breve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.5 Reflexión técnica breve
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-criterios-minimos-de-aceptacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Criterios mínimos de aceptación
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-cierre-evaluativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Cierre evaluativo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Cierre evaluativo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-resultados-esperados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Resultados esperados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-evidencia-del-producto-de-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Evidencia del producto de sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-preguntas-de-defensa-y-reflexion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Preguntas de defensa y reflexión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-rubrica-de-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Rúbrica de evaluación
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Anexos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Anexos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../S00_Guia_algoritmo_a_codigo.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guía algoritmo a código
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../graalvm21_instalacion.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalación de GraalVM 21
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-introduccion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Introducción
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Introducción">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-contexto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Contexto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-indice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Índice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-proposito-de-aprendizaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Propósito de aprendizaje
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-producto-de-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 Producto de sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-metodologia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Metodología
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#16-motivacion-de-la-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 Motivación de la sesión
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.6 Motivación de la sesión">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#161-caso-la-primera-ficha-de-un-dato-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.1 Caso: la primera ficha de un dato real
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#17-ubicacion-en-el-curso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7 Ubicación en el curso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-explica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Explica
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Explica">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-algoritmos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Algoritmos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-estructura-basica-entrada-proceso-salida" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Estructura básica: Entrada-Proceso-Salida
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-representacion-de-algoritmos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Representación de algoritmos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-datos-y-tipos-de-datos-en-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Datos y tipos de datos en Java
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-variables-y-constantes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 Variables y constantes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#26-metodologia-para-resolver-problemas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6 Metodología para resolver problemas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-aplica-actividad-practica-guiada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Aplica: actividad práctica guiada
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Aplica: actividad práctica guiada">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-instalar-y-verificar-java-21-lts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Instalar y verificar Java 21 LTS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-instalar-vs-code-editor-recomendado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Instalar VS Code (editor recomendado)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-compilar-y-ejecutar-el-primer-programa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Compilar y ejecutar el primer programa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-leer-datos-por-teclado-con-scanner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Leer datos por teclado con Scanner
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-ejercicio-1-ficha-de-postulante-con-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Ejercicio 1: Ficha de postulante con variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-ejercicio-2-ficha-de-producto-con-datos-ingresados-por-teclado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Ejercicio 2: Ficha de producto con datos ingresados por teclado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-ejercicio-3-codigo-de-postulante-con-formato-exacto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 Ejercicio 3: Código de postulante con formato exacto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-crea-actividad-autonoma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Crea: actividad autónoma
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Crea: actividad autónoma">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-plantilla-de-evidencia-individual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Plantilla de evidencia individual
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.1 Plantilla de evidencia individual">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#411-datos-del-estudiante" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.1 Datos del estudiante
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#412-trabajo-autonomo-realizado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.2 Trabajo autónomo realizado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#413-evidencia-tecnica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.3 Evidencia técnica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#414-error-o-hallazgo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.4 Error o hallazgo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#415-reflexion-tecnica-breve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.5 Reflexión técnica breve
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-criterios-minimos-de-aceptacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Criterios mínimos de aceptación
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-cierre-evaluativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Cierre evaluativo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Cierre evaluativo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-resultados-esperados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Resultados esperados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-evidencia-del-producto-de-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Evidencia del producto de sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-preguntas-de-defensa-y-reflexion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Preguntas de defensa y reflexión
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-rubrica-de-evaluacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Rúbrica de evaluación
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="s1-algoritmos-y-datos">S1 - Algoritmos y Datos<a class="headerlink" href="#s1-algoritmos-y-datos" title="Permanent link">&para;</a></h1>
+<h2 id="1-introduccion">1. Introducción<a class="headerlink" href="#1-introduccion" title="Permanent link">&para;</a></h2>
+<p>Tiempo: 1h 30min (40 min de contexto y propósito + 50 min de presentación del curso y del sílabo).</p>
+<h3 id="11-contexto">1.1 Contexto<a class="headerlink" href="#11-contexto" title="Permanent link">&para;</a></h3>
+<p>Antes de escribir código hay que comprender el problema, identificar los datos necesarios y diseñar un algoritmo. Esta sesión instala Java 21, ejecuta el primer programa y construye las primeras fichas de datos (entidad, variables, tipos) usando el modelo Entrada-Proceso-Salida.</p>
+<p>Al ser la primera sesión del curso, no hay trabajo de una sesión anterior que revisar; en su lugar, los 50 min adicionales de esta sección se usan para la presentación del curso y del sílabo (docente, evaluación, cronograma de unidades, Proyecto Sello como cierre del semestre). Desde S2, este mismo bloque de tiempo se dedica a revisar el trabajo autónomo de la sesión anterior.</p>
+<h3 id="12-indice">1.2 Índice<a class="headerlink" href="#12-indice" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Algoritmos y su estructura básica.</li>
+<li>Representación de algoritmos: lenguaje natural, pseudocódigo, diagrama de flujo.</li>
+<li>Datos, tipos de datos y variables en Java.</li>
+<li>Constantes y metodología para resolver problemas.</li>
+</ol>
+<h3 id="13-proposito-de-aprendizaje">1.3 Propósito de aprendizaje<a class="headerlink" href="#13-proposito-de-aprendizaje" title="Permanent link">&para;</a></h3>
+<p>Al concluir la clase, estarás en condiciones de:</p>
+<ul>
+<li><strong>Representar y desarrollar</strong> algoritmos básicos que capturen, procesen y muestren datos, usando el modelo Entrada-Proceso-Salida, variables y tipos de datos correctos en Java 21.</li>
+</ul>
+<h3 id="14-producto-de-sesion">1.4 Producto de sesión<a class="headerlink" href="#14-producto-de-sesion" title="Permanent link">&para;</a></h3>
+<p>Programa Java ejecutable que captura, procesa y muestra los datos estructurados de una entidad inicial (postulante o producto), usando variables con nombres y tipos adecuados, y una segunda versión con datos ingresados por teclado.</p>
+<h3 id="15-metodologia">1.5 Metodología<a class="headerlink" href="#15-metodologia" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Actividades</th>
+<th>Orientaciones</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revisión previa individual</td>
+<td>Instalar y verificar Java 21 LTS.</td>
+<td>Trabajo individual, antes de clase; traer evidencia de <code>java --version</code> funcionando.</td>
+<td>Guía de instalación Java 21 (3.1).</td>
+</tr>
+<tr>
+<td>Clase presencial</td>
+<td>Explicación guiada de conceptos (algoritmo, EPS, tipos de datos, variables) y desarrollo de los tres ejercicios guiados.</td>
+<td>Trabajo individual en la propia laptop, siguiendo al docente paso a paso; consulta inmediata ante errores de compilación.</td>
+<td>Enunciados de los ejercicios, editor de código, terminal.</td>
+</tr>
+<tr>
+<td>Evaluación formativa</td>
+<td>Verificación en clase de la compilación y ejecución de los tres programas; inicio de la plantilla de evidencia individual.</td>
+<td>La evidencia se completa y sustenta de forma individual, fuera del aula, según los criterios mínimos de la sección 4.2.</td>
+<td>Plantilla de evidencia individual (4.1), rúbrica de evaluación (5.4).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="16-motivacion-de-la-sesion">1.6 Motivación de la sesión<a class="headerlink" href="#16-motivacion-de-la-sesion" title="Permanent link">&para;</a></h3>
+<h4 id="161-caso-la-primera-ficha-de-un-dato-real">1.6.1 Caso: la primera ficha de un dato real<a class="headerlink" href="#161-caso-la-primera-ficha-de-un-dato-real" title="Permanent link">&para;</a></h4>
+<p>Cualquier programa que gestione información real —una persona, un producto, un préstamo— necesita antes que nada representar correctamente <strong>un solo dato</strong>: qué variables necesita, de qué tipo es cada una, y cómo se captura, procesa y muestra. Hoy construimos la ficha más simple posible de un dato del mundo real, con variables y tipos correctos.</p>
+<p>Preguntas para los estudiantes:</p>
+<ol>
+<li>¿Por qué un programa necesita distinguir entre texto, número entero y número decimal?</li>
+<li>¿Qué diferencia hay entre escribir un valor directo en el código y pedirlo por teclado?</li>
+<li>¿Qué pasa si intentas sumar un número que en realidad quedó guardado como texto?</li>
+<li>¿Qué otro dato del mundo real, además de un postulante o un producto, podrías representar con variables?</li>
+</ol>
+<h3 id="17-ubicacion-en-el-curso">1.7 Ubicación en el curso<a class="headerlink" href="#17-ubicacion-en-el-curso" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Unidad: U1 - Estructuras secuenciales y condicionales.</li>
+<li>Producto de unidad: Portafolio de Soluciones Algorítmicas: de la secuencia a la toma de decisiones.</li>
+<li>Producto del curso: Proyecto Sello - solución CLI funcional para un problema real y acotado (Unidad III).</li>
+<li>Avance del producto en esta sesión: primeras fichas de datos con variables y tipos correctos; base conceptual para todo el portafolio.</li>
+</ul>
+<p>Roadmap del producto de la unidad:</p>
+<pre class="mermaid"><code>flowchart TB
+    S1["S1&lt;br/&gt;Algoritmos, EPS,&lt;br/&gt;variables y tipos"]
+    S2["S2&lt;br/&gt;Programación&lt;br/&gt;secuencial"]
+    S3["S3&lt;br/&gt;Programación&lt;br/&gt;condicional"]
+    S4["S4&lt;br/&gt;Funciones y TDD"]
+    S5["S5&lt;br/&gt;Evaluación U1"]
+
+    S1 --&gt; S2 --&gt; S3 --&gt; S4 --&gt; S5
+
+    classDef today fill:#ffe08a,stroke:#9a6b00,stroke-width:2px,color:#111;
+    class S1 today;</code></pre>
+<h2 id="2-explica">2. Explica<a class="headerlink" href="#2-explica" title="Permanent link">&para;</a></h2>
+<p>Tiempo: 50 min.</p>
+<h3 id="21-algoritmos">2.1 Algoritmos<a class="headerlink" href="#21-algoritmos" title="Permanent link">&para;</a></h3>
+<p>Un <strong>algoritmo</strong> es un conjunto ordenado y finito de pasos que permite resolver un problema.</p>
+<p><strong>Características:</strong></p>
+<ul>
+<li><strong>Preciso:</strong> cada instrucción debe ser clara.</li>
+<li><strong>Definido:</strong> con la misma entrada produce el mismo resultado.</li>
+<li><strong>Finito:</strong> termina después de una cantidad limitada de pasos.</li>
+<li><strong>Ordenado:</strong> sigue una secuencia lógica.</li>
+</ul>
+<p><strong>Error frecuente</strong>: escribir pasos ambiguos ("procesar los datos") en vez de instrucciones concretas y verificables ("sumar numero1 y numero2").</p>
+<h3 id="22-estructura-basica-entrada-proceso-salida">2.2 Estructura básica: Entrada-Proceso-Salida<a class="headerlink" href="#22-estructura-basica-entrada-proceso-salida" title="Permanent link">&para;</a></h3>
+<p>Todo algoritmo organiza la solución en tres partes:</p>
+<pre class="mermaid"><code>flowchart LR
+    E[/Entrada/] --&gt; P[Proceso] --&gt; S[/Salida/]</code></pre>
+<ul>
+<li><strong>Entrada:</strong> datos que recibe (escritos en el código o ingresados por teclado).</li>
+<li><strong>Proceso:</strong> operaciones o transformaciones que realiza.</li>
+<li><strong>Salida:</strong> resultado que muestra.</li>
+</ul>
+<p>La Entrada tiene dos formas concretas en un programa: un valor <strong>escrito directamente en el código</strong> (queda fijo cada vez que se ejecuta) o un valor <strong>pedido al usuario durante la ejecución</strong> (cambia en cada corrida). Para pedir datos por teclado se usa la clase <code>Scanner</code> de la librería estándar (se ve en la práctica, sección 3.4). El Ejercicio 1 (3.5) trabaja con la primera forma; los Ejercicios 2 y 3 (3.6, 3.7), con la segunda.</p>
+<h3 id="23-representacion-de-algoritmos">2.3 Representación de algoritmos<a class="headerlink" href="#23-representacion-de-algoritmos" title="Permanent link">&para;</a></h3>
+<p>Representar un algoritmo ayuda a ordenar la solución antes de programarla.</p>
+<p><strong>Lenguaje natural:</strong></p>
+<ol>
+<li>Leer dos números.</li>
+<li>Sumar los números.</li>
+<li>Mostrar el resultado.</li>
+</ol>
+<p><strong>Pseudocódigo:</strong></p>
+<div class="highlight"><pre><span></span><code>Inicio
+Leer numero1
+Leer numero2
+suma &lt;- numero1 + numero2
+Escribir suma
+Fin
+</code></pre></div>
+<p><strong>Diagrama de flujo:</strong></p>
+<pre class="mermaid"><code>flowchart TD
+inicio([Inicio]) --&gt; entrada[/Leer dos numeros/]
+entrada --&gt; proceso[Sumar los numeros]
+proceso --&gt; salida[/Mostrar la suma/]
+salida --&gt; fin([Fin])</code></pre>
+<p><strong>Error frecuente</strong>: saltar directo al código sin pasar por pseudocódigo — dificulta detectar errores de lógica antes de escribir Java.</p>
+<h3 id="24-datos-y-tipos-de-datos-en-java">2.4 Datos y tipos de datos en Java<a class="headerlink" href="#24-datos-y-tipos-de-datos-en-java" title="Permanent link">&para;</a></h3>
+<p>Un dato es una representación de información que puede almacenarse y procesarse. En Java, el tipo se declara explícitamente y el compilador lo verifica antes de ejecutar el programa.</p>
+<table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Tipo Java</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entero</td>
+<td><code>int</code></td>
+<td><code>5</code>, <code>-10</code>, <code>200</code></td>
+</tr>
+<tr>
+<td>Real (decimal)</td>
+<td><code>double</code></td>
+<td><code>3.14</code>, <code>25.8</code>, <code>-7.5</code></td>
+</tr>
+<tr>
+<td>Carácter</td>
+<td><code>char</code></td>
+<td><code>'A'</code>, <code>'7'</code>, <code>'#'</code></td>
+</tr>
+<tr>
+<td>Cadena</td>
+<td><code>String</code></td>
+<td><code>"Carlos"</code>, <code>"Lima"</code></td>
+</tr>
+<tr>
+<td>Lógico o booleano</td>
+<td><code>boolean</code></td>
+<td><code>true</code>, <code>false</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Criterio de uso</strong>: se elige el tipo según la información — <code>int</code> para cantidades enteras, <code>double</code> para montos o promedios, <code>String</code> para texto, <code>boolean</code> para condiciones.</p>
+<p><strong>Error frecuente</strong>: declarar todo como <code>String</code> (incluidos números) — impide operar aritméticamente sin convertir, y oculta errores que el compilador detectaría con el tipo correcto.</p>
+<h3 id="25-variables-y-constantes">2.5 Variables y constantes<a class="headerlink" href="#25-variables-y-constantes" title="Permanent link">&para;</a></h3>
+<p>Una <strong>variable</strong> es un espacio de memoria identificado por un nombre, con un tipo fijo y un valor que puede cambiar. En Java se declara con el tipo antes del nombre:</p>
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">edad</span><span class="p">;</span>
+<span class="kt">double</span><span class="w"> </span><span class="n">sueldo</span><span class="p">;</span>
+<span class="n">String</span><span class="w"> </span><span class="n">nombre</span><span class="p">;</span>
+
+<span class="n">edad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">20</span><span class="p">;</span>
+<span class="n">sueldo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1500.50</span><span class="p">;</span>
+<span class="n">nombre</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Juan&quot;</span><span class="p">;</span>
+</code></pre></div>
+<p>O declarando y asignando en un solo paso:</p>
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="n">edad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">20</span><span class="p">;</span>
+<span class="kt">double</span><span class="w"> </span><span class="n">sueldo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">1500.50</span><span class="p">;</span>
+<span class="n">String</span><span class="w"> </span><span class="n">nombre</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Juan&quot;</span><span class="p">;</span>
+</code></pre></div>
+<p><strong>Reglas para nombrar variables</strong>: son adecuados nombres como <code>edad</code>, <code>promedio</code>, <code>totalVentas</code> y <code>notaFinal</code> (convención <code>camelCase</code> en Java: la primera palabra en minúscula y cada palabra siguiente inicia en mayúscula, sin espacios ni guiones). No son adecuados <code>1edad</code>, <code>total ventas</code> ni <code>@numero</code>.</p>
+<p>Una <strong>constante</strong> es un valor que no debe cambiar durante la ejecución. En Java se declara con <code>final</code>, y por convención su nombre va en mayúsculas:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">final</span><span class="w"> </span><span class="kt">double</span><span class="w"> </span><span class="n">PI</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">3.1416</span><span class="p">;</span>
+<span class="kd">final</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">INSTITUCION</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Universidad Peruana Unión&quot;</span><span class="p">;</span>
+</code></pre></div>
+<p><strong>Error frecuente</strong>: reasignar una variable declarada <code>final</code> — el compilador lo rechaza; si un valor cambia durante la ejecución, no debe ser <code>final</code>.</p>
+<h3 id="26-metodologia-para-resolver-problemas">2.6 Metodología para resolver problemas<a class="headerlink" href="#26-metodologia-para-resolver-problemas" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Comprender el problema: ¿qué se pide?</li>
+<li>Identificar entradas: ¿qué datos necesito?</li>
+<li>Diseñar el proceso: ¿qué operaciones o decisiones realizaré?</li>
+<li>Definir salidas: ¿qué debe mostrar el programa?</li>
+<li>Diseñar pruebas: ¿con qué casos comprobaré que funciona?</li>
+<li>Escribir, compilar, ejecutar y corregir el código.</li>
+</ol>
+<p>En cada ejercicio de este curso se aplican estos pasos antes de programar.</p>
+<h2 id="3-aplica-actividad-practica-guiada">3. Aplica: actividad práctica guiada<a class="headerlink" href="#3-aplica-actividad-practica-guiada" title="Permanent link">&para;</a></h2>
+<p>Tiempo: 3h 20min (4 horas académicas de 50 min, en laboratorio).</p>
+<p>Hoja de ruta de la sesión práctica:</p>
+<ul>
+<li><strong>3.1</strong> Instalar y verificar Java 21 LTS.</li>
+<li><strong>3.2</strong> Instalar VS Code (editor recomendado).</li>
+<li><strong>3.3</strong> Compilar y ejecutar el primer programa.</li>
+<li><strong>3.4</strong> Leer datos por teclado con <code>Scanner</code>.</li>
+<li><strong>3.5</strong> Ejercicio 1: ficha de postulante con variables.</li>
+<li><strong>3.6</strong> Ejercicio 2: ficha de producto con datos por teclado.</li>
+<li><strong>3.7</strong> Ejercicio 3: código de postulante con formato exacto.</li>
+</ul>
+<h3 id="31-instalar-y-verificar-java-21-lts">3.1 Instalar y verificar Java 21 LTS<a class="headerlink" href="#31-instalar-y-verificar-java-21-lts" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> entorno de desarrollo configurado con Java 21.</p>
+<p>Se recomienda Eclipse Temurin 21, una distribución OpenJDK de soporte
+prolongado, instalada con el gestor de paquetes nativo de cada sistema
+operativo (evita instaladores manuales y mantiene el JDK actualizable).</p>
+<p><strong>Windows</strong> — PowerShell como usuario normal:</p>
+<div class="highlight"><pre><span></span><code><span class="n">winget</span> <span class="n">install</span> <span class="p">-</span><span class="n">-id</span> <span class="n">EclipseAdoptium</span><span class="p">.</span><span class="n">Temurin</span><span class="p">.</span><span class="n">21</span><span class="p">.</span><span class="n">JDK</span> <span class="p">-</span><span class="o">-exact</span>
+</code></pre></div>
+<p><strong>macOS</strong> (Homebrew no viene preinstalado en ningún Mac; una vez instalado,
+el comando de Temurin es el mismo para Intel y para Apple Silicon
+M1/M2/M3/M4 — Homebrew detecta la arquitectura automáticamente):</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># 1. Instalar Homebrew (si no lo tiene)</span>
+/bin/bash<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh<span class="k">)</span><span class="s2">&quot;</span>
+
+<span class="c1"># 2. Solo en Apple Silicon (M1/M2/M3/M4): agregar Homebrew al PATH.</span>
+<span class="c1">#    Se instala en /opt/homebrew (no en /usr/local como en Intel), y el</span>
+<span class="c1">#    propio instalador lo pide como paso obligatorio, no opcional.</span>
+<span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;eval &quot;$(/opt/homebrew/bin/brew shellenv)&quot;&#39;</span><span class="w"> </span>&gt;&gt;<span class="w"> </span>~/.zprofile
+<span class="nb">eval</span><span class="w"> </span><span class="s2">&quot;</span><span class="k">$(</span>/opt/homebrew/bin/brew<span class="w"> </span>shellenv<span class="k">)</span><span class="s2">&quot;</span>
+
+<span class="c1"># 3. Instalar Temurin 21</span>
+brew<span class="w"> </span>install<span class="w"> </span>--cask<span class="w"> </span>temurin@21
+</code></pre></div>
+<p><strong>Linux (Ubuntu/Debian)</strong> — repositorio oficial de Adoptium vía <code>apt</code>:</p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>wget<span class="w"> </span>apt-transport-https<span class="w"> </span>gpg
+wget<span class="w"> </span>-qO<span class="w"> </span>-<span class="w"> </span>https://packages.adoptium.net/artifactory/api/gpg/key/public<span class="w"> </span><span class="p">|</span><span class="w"> </span>gpg<span class="w"> </span>--dearmor<span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/trusted.gpg.d/adoptium.gpg<span class="w"> </span>&gt;<span class="w"> </span>/dev/null
+<span class="nb">echo</span><span class="w"> </span><span class="s2">&quot;deb https://packages.adoptium.net/artifactory/deb </span><span class="k">$(</span>awk<span class="w"> </span>-F<span class="o">=</span><span class="w"> </span><span class="s1">&#39;/^VERSION_CODENAME/{print$2}&#39;</span><span class="w"> </span>/etc/os-release<span class="k">)</span><span class="s2"> main&quot;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/adoptium.list
+sudo<span class="w"> </span>apt<span class="w"> </span>update
+sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>temurin-21-jdk
+</code></pre></div>
+<p><strong>Linux (Fedora/RHEL)</strong> — repositorio oficial de Adoptium vía <code>dnf</code>:</p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/yum.repos.d/adoptium.repo<span class="w"> </span>&gt;<span class="w"> </span>/dev/null<span class="w"> </span><span class="s">&lt;&lt;&#39;EOF&#39;</span>
+<span class="s">[Adoptium]</span>
+<span class="s">name=Adoptium</span>
+<span class="s">baseurl=https://packages.adoptium.net/artifactory/rpm/$(. /etc/os-release; echo $ID)/$releasever/$basearch</span>
+<span class="s">enabled=1</span>
+<span class="s">gpgcheck=1</span>
+<span class="s">gpgkey=https://packages.adoptium.net/artifactory/api/gpg/key/public</span>
+<span class="s">EOF</span>
+sudo<span class="w"> </span>dnf<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>temurin-21-jdk
+</code></pre></div>
+<p>Al finalizar, cierre y vuelva a abrir la terminal. Verifique la instalación:</p>
+<div class="highlight"><pre><span></span><code><span class="n">java</span> <span class="p">-</span><span class="n">-version</span>
+<span class="n">javac</span> <span class="p">-</span><span class="n">-version</span>
+</code></pre></div>
+<p>Las dos comprobaciones deben mostrar Java 21.</p>
+<p>Evidencia requerida:</p>
+<div class="highlight"><pre><span></span><code>java --version  -&gt; 21
+javac --version -&gt; 21
+</code></pre></div>
+<p><strong>Error frecuente</strong>: si aparece una versión anterior (por ejemplo Java 17), hay otro JDK primero en el <code>Path</code>. En Windows: <code>where java</code> y <code>where javac</code> muestran cuál se está usando; configure <code>JAVA_HOME</code> con la ruta del JDK 21 y priorícelo en <code>Path</code>, luego abra una terminal nueva.</p>
+<h3 id="32-instalar-vs-code-editor-recomendado">3.2 Instalar VS Code (editor recomendado)<a class="headerlink" href="#32-instalar-vs-code-editor-recomendado" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> editor de código configurado con soporte de Java.</p>
+<p>El curso usa <strong>VS Code</strong> como editor por defecto. No es obligatorio para la Unidad I —un editor de texto simple y la terminal alcanzan—, pero facilita el resto del curso.</p>
+<p><strong>Windows</strong> — PowerShell como usuario normal, con <code>winget</code> (viene instalado en Windows 10/11):</p>
+<div class="highlight"><pre><span></span><code><span class="n">winget</span> <span class="n">install</span> <span class="n">-e</span> <span class="p">-</span><span class="n">-id</span> <span class="n">Microsoft</span><span class="p">.</span><span class="n">VisualStudioCode</span>
+</code></pre></div>
+<p><strong>macOS</strong> (con Homebrew, ya instalado en el paso 3.1):</p>
+<div class="highlight"><pre><span></span><code>brew<span class="w"> </span>install<span class="w"> </span>--cask<span class="w"> </span>visual-studio-code
+</code></pre></div>
+<p><strong>Linux (Ubuntu/Debian)</strong> — con <code>snap</code> (viene instalado en Ubuntu):</p>
+<div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>snap<span class="w"> </span>install<span class="w"> </span>--classic<span class="w"> </span>code
+</code></pre></div>
+<p>En cualquier sistema también puede descargarse el instalador desde <a href="https://code.visualstudio.com/download">https://code.visualstudio.com/download</a>.</p>
+<p>Al finalizar, instale la extensión de Java desde la terminal:</p>
+<div class="highlight"><pre><span></span><code>code<span class="w"> </span>--install-extension<span class="w"> </span>vscjava.vscode-java-pack
+</code></pre></div>
+<p>Verifique la instalación:</p>
+<div class="highlight"><pre><span></span><code>code<span class="w"> </span>--version
+</code></pre></div>
+<h3 id="33-compilar-y-ejecutar-el-primer-programa">3.3 Compilar y ejecutar el primer programa<a class="headerlink" href="#33-compilar-y-ejecutar-el-primer-programa" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> confirmar que el ciclo escribir → compilar → ejecutar funciona, antes de sumarle variables y tipos de datos.</p>
+<p>Java se <strong>compila</strong> primero (<code>javac</code>, genera un archivo <code>.class</code> con bytecode) y luego se <strong>ejecuta</strong> con la máquina virtual (<code>java</code>). El compilar/ejecutar de este paso se hace desde la terminal (o desde la terminal integrada de VS Code, instalado en el paso anterior) — no se necesita un proyecto Maven para esto en toda la Unidad I.</p>
+<p>Crea un archivo <code>HolaMundo.java</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">HolaMundo</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Hola Mundo&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><strong>Error frecuente</strong>: el nombre del archivo (<code>HolaMundo.java</code>) debe coincidir exactamente con el nombre de la clase pública (<code>public class HolaMundo</code>) — si no coinciden, <code>javac</code> rechaza la compilación.</p>
+<p>Compila y ejecuta:</p>
+<div class="highlight"><pre><span></span><code>javac<span class="w"> </span>HolaMundo.java
+java<span class="w"> </span>HolaMundo
+</code></pre></div>
+<p>Debe imprimir <code>Hola Mundo</code> en la terminal. Si este paso falla, el problema está en la instalación de Java o en el nombre del archivo — más simple de diagnosticar aquí, sin variables ni tipos de datos todavía de por medio.</p>
+<h3 id="34-leer-datos-por-teclado-con-scanner">3.4 Leer datos por teclado con <code>Scanner</code><a class="headerlink" href="#34-leer-datos-por-teclado-con-scanner" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> confirmar que se puede pedir un dato al usuario, convertirlo al tipo correcto y operarlo — la segunda forma de Entrada descrita en 2.2.</p>
+<p>Para pedir datos por teclado se usa la clase <code>Scanner</code> de la librería estándar:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.Scanner</span><span class="p">;</span>
+
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Edades</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">Scanner</span><span class="w"> </span><span class="n">sc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Scanner</span><span class="p">(</span><span class="n">System</span><span class="p">.</span><span class="na">in</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Edad: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">edadTexto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Tipo antes de convertir: String (texto), no se puede sumar directamente&quot;</span><span class="p">);</span>
+
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">edad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Integer</span><span class="p">.</span><span class="na">parseInt</span><span class="p">(</span><span class="n">edadTexto</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Edad el proximo anio: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="p">(</span><span class="n">edad</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">));</span>
+
+<span class="w">        </span><span class="n">sc</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><strong>Error frecuente</strong>: intentar sumar <code>edadTexto + 1</code> sin convertir — en Java esto concatena el texto "1" en vez de sumar (por ejemplo, <code>"16" + 1</code> da <code>"161"</code>, no <code>17</code>). El dato ingresado por teclado siempre llega como <code>String</code>; hay que convertirlo con <code>Integer.parseInt()</code> (para <code>int</code>) o <code>Double.parseDouble()</code> (para <code>double</code>) antes de operarlo numéricamente.</p>
+<h3 id="35-ejercicio-1-ficha-de-postulante-con-variables">3.5 Ejercicio 1: Ficha de postulante con variables<a class="headerlink" href="#35-ejercicio-1-ficha-de-postulante-con-variables" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> programa Java que construye una ficha usando variables y constantes.</p>
+<p><strong>Problema:</strong> construir una ficha de postulante, almacenando los datos en variables y usando constantes para los datos institucionales.</p>
+<p><strong>Resolución guiada:</strong></p>
+<ol>
+<li><strong>Comprender</strong>: se necesita separar los datos de la salida y usar tipos de datos distintos.</li>
+<li><strong>Entradas</strong>: datos escritos en el programa y guardados en variables: texto, entero, decimal y lógico.</li>
+<li><strong>Procesos</strong>:</li>
+<li>declarar constantes con <code>final</code> y nombres en mayúsculas para datos fijos.</li>
+<li>declarar variables con nombres claros para los datos del postulante.</li>
+<li>asignar un valor a cada variable según su tipo.</li>
+<li>mostrar los valores con <code>System.out.println()</code>.</li>
+<li><strong>Salidas</strong>: ficha de postulante construida a partir de variables.</li>
+<li><strong>Pruebas</strong>:</li>
+<li>caso normal: ejecuta el programa y comprueba que la ficha use los valores de las variables.</li>
+<li>caso de variación: cambia <code>postulante</code>, <code>edad</code> o <code>promedio</code> y vuelve a compilar/ejecutar.</li>
+<li>caso de nombres: revisa si las variables describen claramente el dato que guardan.</li>
+<li><strong>Código</strong>:</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">FichaPostulante</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kd">final</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">INSTITUCION</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Universidad Peruana Union&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">carrera</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Ingenieria de Sistemas&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">postulante</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Jarib Sullon&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">edad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">16</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">promedio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">18.5</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">boolean</span><span class="w"> </span><span class="n">admitido</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;--- Ficha de postulante ---&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Institucion: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">INSTITUCION</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Carrera: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">carrera</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Postulante: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">postulante</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Edad: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">edad</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Promedio: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">promedio</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Admitido: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">admitido</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 id="36-ejercicio-2-ficha-de-producto-con-datos-ingresados-por-teclado">3.6 Ejercicio 2: Ficha de producto con datos ingresados por teclado<a class="headerlink" href="#36-ejercicio-2-ficha-de-producto-con-datos-ingresados-por-teclado" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> programa Java que lee datos por teclado, los convierte y calcula un resultado.</p>
+<p><strong>Problema:</strong> solicitar por teclado los datos de un producto y calcular el precio total. Convertir cantidad y precio al tipo adecuado.</p>
+<p><strong>Resolución guiada:</strong></p>
+<ol>
+<li><strong>Comprender</strong>: el usuario ingresará los datos durante la ejecución; el programa debe convertirlos y calcular un resultado.</li>
+<li><strong>Entradas</strong>: nombre del producto, categoría, cantidad y precio unitario.</li>
+<li><strong>Procesos</strong>:</li>
+<li>leer texto con <code>Scanner.nextLine()</code>.</li>
+<li>convertir la cantidad con <code>Integer.parseInt()</code> porque es un número entero.</li>
+<li>convertir el precio con <code>Double.parseDouble()</code> porque puede tener decimales.</li>
+<li>calcular el precio total multiplicando cantidad por precio unitario.</li>
+<li>mostrar una ficha ordenada con los datos y el resultado.</li>
+<li><strong>Salidas</strong>: ficha de producto con precio total calculado.</li>
+<li><strong>Pruebas</strong>:</li>
+<li>caso normal: ingresa datos completos, una cantidad entera y un precio decimal.</li>
+<li>caso de variación: prueba con otro producto y otra cantidad.</li>
+<li>caso excepcional: si escribes texto en la cantidad, <code>Integer.parseInt()</code> lanza <code>NumberFormatException</code> y el programa termina — ese caso se usa más adelante para hablar de validación y manejo de excepciones.</li>
+<li><strong>Código</strong>:</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.Scanner</span><span class="p">;</span>
+
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">FichaProducto</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">Scanner</span><span class="w"> </span><span class="n">sc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Scanner</span><span class="p">(</span><span class="n">System</span><span class="p">.</span><span class="na">in</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Nombre del producto: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">nombre</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Categoria: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">categoria</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Cantidad: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">cantidad</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Integer</span><span class="p">.</span><span class="na">parseInt</span><span class="p">(</span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">());</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Precio unitario: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">precio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Double</span><span class="p">.</span><span class="na">parseDouble</span><span class="p">(</span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">());</span>
+
+<span class="w">        </span><span class="kt">double</span><span class="w"> </span><span class="n">total</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cantidad</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">precio</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;--- Ficha de producto ---&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Nombre: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">nombre</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Categoria: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">categoria</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Cantidad: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">cantidad</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Precio unitario: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">precio</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Total: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">total</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">sc</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h3 id="37-ejercicio-3-codigo-de-postulante-con-formato-exacto">3.7 Ejercicio 3: Código de postulante con formato exacto<a class="headerlink" href="#37-ejercicio-3-codigo-de-postulante-con-formato-exacto" title="Permanent link">&para;</a></h3>
+<p><strong>Producto del paso:</strong> programa Java que construye una salida con formato exacto, concatenando texto.</p>
+<p><strong>Problema:</strong> leer el nombre del postulante, el año de postulación, el semestre y el puesto de ingreso. Mostrar una ficha con esos datos y un código formado por el año, el semestre, un guion y el puesto.</p>
+<p><strong>Entrada:</strong></p>
+<ul>
+<li>Nombre del postulante como texto.</li>
+<li>Año de postulación como texto numérico.</li>
+<li>Semestre como texto numérico.</li>
+<li>Puesto de ingreso como texto de cuatro dígitos.</li>
+</ul>
+<p><strong>Salida esperada:</strong></p>
+<div class="highlight"><pre><span></span><code>POSTULANTE: Ana
+ANIO: 2026
+SEMESTRE: 1
+PUESTO: 0415
+CODIGO: 20261-0415
+</code></pre></div>
+<p><strong>Resolución guiada:</strong></p>
+<ol>
+<li><strong>Comprender</strong>: el programa debe leer datos y mostrarlos con formato exacto.</li>
+<li><strong>Entradas</strong>: <code>postulante</code>, <code>anio</code>, <code>semestre</code> y <code>puesto</code>, todos como <code>String</code> (no se convierten a número porque el puesto conserva ceros a la izquierda, algo que <code>int</code> no puede representar).</li>
+<li><strong>Procesos</strong>:</li>
+<li>leer cada dato con <code>Scanner.nextLine()</code>.</li>
+<li>conservar el puesto con cuatro dígitos, por ejemplo <code>"0415"</code>.</li>
+<li>construir el código concatenando <code>anio</code>, <code>semestre</code>, <code>"-"</code> y <code>puesto</code> con el operador <code>+</code>.</li>
+<li><strong>Salidas</strong>: datos del postulante y código de registro.</li>
+<li><strong>Pruebas</strong>: usa el ejemplo y luego cambia nombre, año, semestre y puesto.</li>
+<li><strong>Código</strong>:</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">java.util.Scanner</span><span class="p">;</span>
+
+<span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">CodigoPostulante</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">Scanner</span><span class="w"> </span><span class="n">sc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Scanner</span><span class="p">(</span><span class="n">System</span><span class="p">.</span><span class="na">in</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Postulante: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">postulante</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Anio: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">anio</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Semestre: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">semestre</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">print</span><span class="p">(</span><span class="s">&quot;Puesto: &quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">puesto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sc</span><span class="p">.</span><span class="na">nextLine</span><span class="p">();</span>
+
+<span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">codigo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">anio</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">semestre</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">&quot;-&quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">puesto</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;POSTULANTE: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">postulante</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;ANIO: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">anio</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;SEMESTRE: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">semestre</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;PUESTO: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">puesto</span><span class="p">);</span>
+<span class="w">        </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;CODIGO: &quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">codigo</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">sc</span><span class="p">.</span><span class="na">close</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p><strong>Error frecuente</strong>: convertir <code>puesto</code> a <code>int</code> para "limpiar" el dato — al hacerlo, <code>"0415"</code> se convierte en <code>415</code> y el código final queda mal formado (<code>20261-415</code> en vez de <code>20261-0415</code>). Un dato con ceros a la izquierda que nunca se opera aritméticamente debe quedarse como <code>String</code>.</p>
+<h2 id="4-crea-actividad-autonoma">4. Crea: actividad autónoma<a class="headerlink" href="#4-crea-actividad-autonoma" title="Permanent link">&para;</a></h2>
+<p>Tiempo: 2h fuera del aula.</p>
+<p>Cada estudiante documenta, en Java, tres fichas adicionales a las trabajadas en clase.</p>
+<h3 id="41-plantilla-de-evidencia-individual">4.1 Plantilla de evidencia individual<a class="headerlink" href="#41-plantilla-de-evidencia-individual" title="Permanent link">&para;</a></h3>
+<p>Entrega un PDF con el siguiente nombre:</p>
+<div class="highlight"><pre><span></span><code>S01_FP_ApellidoNombre.pdf
+</code></pre></div>
+<h4 id="411-datos-del-estudiante">4.1.1 Datos del estudiante<a class="headerlink" href="#411-datos-del-estudiante" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Nombre:</li>
+<li>Sesión: S01 - Algoritmos y Datos</li>
+<li>Link de GitHub:</li>
+</ul>
+<h4 id="412-trabajo-autonomo-realizado">4.1.2 Trabajo autónomo realizado<a class="headerlink" href="#412-trabajo-autonomo-realizado" title="Permanent link">&para;</a></h4>
+<p>Completa y evidencia estas tareas:</p>
+<ol>
+<li>Ficha de un versículo bíblico favorito, con variables declaradas directamente en el código: libro (<code>String</code>), capítulo (<code>int</code>), versículo (<code>int</code>) y texto (<code>String</code>).</li>
+<li>Ficha de tu mascota favorita (o una imaginaria), con datos ingresados por teclado: nombre (<code>String</code>), especie (<code>String</code>), edad (<code>int</code>) y peso (<code>double</code>).</li>
+<li>Un ejercicio nuevo con una entidad de tu elección (un dato real que te interese representar), desarrollado en dos versiones: primero como ficha simple con variables, luego con datos ingresados por teclado. <strong>Este tercer ejercicio es el producto de la sesión.</strong></li>
+</ol>
+<h4 id="413-evidencia-tecnica">4.1.3 Evidencia técnica<a class="headerlink" href="#413-evidencia-tecnica" title="Permanent link">&para;</a></h4>
+<p>Incluye, por cada uno de los tres programas:</p>
+<ul>
+<li>Código fuente completo (<code>.java</code>).</li>
+<li>Captura de la compilación sin errores (<code>javac</code>).</li>
+<li>Captura de la ejecución con datos de prueba (<code>java</code>).</li>
+</ul>
+<h4 id="414-error-o-hallazgo">4.1.4 Error o hallazgo<a class="headerlink" href="#414-error-o-hallazgo" title="Permanent link">&para;</a></h4>
+<p>Describe un error de compilación o de conversión de tipos que hayas enfrentado y cómo lo resolviste.</p>
+<h4 id="415-reflexion-tecnica-breve">4.1.5 Reflexión técnica breve<a class="headerlink" href="#415-reflexion-tecnica-breve" title="Permanent link">&para;</a></h4>
+<p>Responde en 5 a 8 líneas:</p>
+<div class="highlight"><pre><span></span><code>¿Qué diferencia encontraste entre programar con tipos explícitos en Java
+y lo que conoces de otros lenguajes sin tipos declarados? ¿Qué ventaja o
+dificultad te generó tener que declarar el tipo de cada variable?
+</code></pre></div>
+<h3 id="42-criterios-minimos-de-aceptacion">4.2 Criterios mínimos de aceptación<a class="headerlink" href="#42-criterios-minimos-de-aceptacion" title="Permanent link">&para;</a></h3>
+<p>La evidencia individual se considera completa si:</p>
+<ul>
+<li>El archivo respeta el nombre solicitado.</li>
+<li>El entorno utiliza Java 21 (<code>java --version</code> en la evidencia).</li>
+<li>Los tres programas compilan sin errores y ejecutan correctamente.</li>
+<li>Las variables tienen nombres claros y el tipo correcto para el dato que guardan.</li>
+<li>Las constantes usan <code>final</code> y mayúsculas.</li>
+<li>La entidad del ejercicio 3 está bien definida y justificada por el propio estudiante.</li>
+</ul>
+<h2 id="5-cierre-evaluativo">5. Cierre evaluativo<a class="headerlink" href="#5-cierre-evaluativo" title="Permanent link">&para;</a></h2>
+<p>Tiempo: 10 min.</p>
+<h3 id="51-resultados-esperados">5.1 Resultados esperados<a class="headerlink" href="#51-resultados-esperados" title="Permanent link">&para;</a></h3>
+<p>Al finalizar la sesión, el estudiante debe demostrar que:</p>
+<ul>
+<li>Instala y verifica Java 21 LTS de forma reproducible.</li>
+<li>Compila y ejecuta un programa Java desde la terminal (<code>javac</code> / <code>java</code>).</li>
+<li>Declara variables con el tipo correcto según el dato (<code>int</code>, <code>double</code>, <code>String</code>, <code>boolean</code>).</li>
+<li>Declara constantes con <code>final</code>.</li>
+<li>Lee datos por teclado con <code>Scanner</code> y los convierte al tipo correcto antes de operarlos.</li>
+<li>Aplica el modelo Entrada-Proceso-Salida para representar y resolver un problema simple.</li>
+</ul>
+<h3 id="52-evidencia-del-producto-de-sesion">5.2 Evidencia del producto de sesión<a class="headerlink" href="#52-evidencia-del-producto-de-sesion" title="Permanent link">&para;</a></h3>
+<p>Cada estudiante entrega un PDF individual siguiendo la plantilla de la sección 4.1.</p>
+<p>Nombre del archivo:</p>
+<div class="highlight"><pre><span></span><code>S01_FP_ApellidoNombre.pdf
+</code></pre></div>
+<h3 id="53-preguntas-de-defensa-y-reflexion">5.3 Preguntas de defensa y reflexión<a class="headerlink" href="#53-preguntas-de-defensa-y-reflexion" title="Permanent link">&para;</a></h3>
+<ol>
+<li>¿Qué diferencia hay entre declarar una variable y asignarle un valor?</li>
+<li>¿Por qué un dato ingresado por <code>Scanner</code> siempre llega como <code>String</code>, aunque represente un número?</li>
+<li>¿Qué pasa si intentas sumar dos valores <code>String</code> en vez de convertirlos primero?</li>
+<li>¿Cuándo conviene usar <code>final</code> y cuándo una variable normal?</li>
+<li>¿Por qué el código de postulante debe conservar el puesto como <code>String</code> y no como <code>int</code>?</li>
+</ol>
+<h3 id="54-rubrica-de-evaluacion">5.4 Rúbrica de evaluación<a class="headerlink" href="#54-rubrica-de-evaluacion" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Dimensión</th>
+<th style="text-align: right;">Peso</th>
+<th>3 - Logro destacado</th>
+<th>2 - Logro</th>
+<th>1 - Proceso</th>
+<th>0 - Inicio</th>
+<th style="text-align: right;">Puntuación obtenida</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Instalación y ejecución</td>
+<td style="text-align: right;">2</td>
+<td>Java 21 verificado y programas compilan/ejecutan sin errores.</td>
+<td>Java 21 instalado, ejecución con detalles menores.</td>
+<td>Instalación o ejecución incompleta.</td>
+<td>Los programas no compilan.</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>2. Tipos de datos y variables</td>
+<td style="text-align: right;">2</td>
+<td>Tipos correctos en todos los casos, nombres claros, constantes bien usadas.</td>
+<td>Tipos y nombres correctos con detalles menores.</td>
+<td>Uso parcial o inconsistente de tipos.</td>
+<td>No declara tipos ni variables correctamente.</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>3. Entrada por teclado y conversión</td>
+<td style="text-align: right;">2</td>
+<td><code>Scanner</code> y conversión de tipos aplicados correctamente en todos los ejercicios.</td>
+<td>Aplicado con detalles menores.</td>
+<td>Conversión incompleta o con errores.</td>
+<td>No usa <code>Scanner</code> ni convierte tipos.</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>4. Entidad propia</td>
+<td style="text-align: right;">2</td>
+<td>Entidad clara, bien justificada, ambas versiones completas.</td>
+<td>Entidad coherente, alguna versión incompleta.</td>
+<td>Entidad poco clara o versiones muy básicas.</td>
+<td>No presenta producto propio.</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>5. Orden y reflexión</td>
+<td style="text-align: right;">1</td>
+<td>Evidencia ordenada y reflexión técnica clara.</td>
+<td>Evidencia suficiente y reflexión comprensible.</td>
+<td>Evidencia incompleta o reflexión superficial.</td>
+<td>Evidencia desordenada o sin reflexión.</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>Puntuación acumulada = suma de (<code>Peso</code> * <code>Puntuación obtenida</code>) = ____.</p>
+<p>Nota final = (<code>Puntuación acumulada</code> / 27) * 20 = ____.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Angel Sullon @asullom - UPeU 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.top", "toc.follow", "content.code.copy", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid.js"></script>
+      
+    
+  </body>
+</html>
