@@ -2,6 +2,8 @@ site_name: Fundamentos de Programación - Libro digital
 site_description: Guías de programación en Java 21 publicadas como libro digital con MkDocs.
 site_author: UPeU
 copyright: Angel Sullon @asullom - UPeU 2026
+repo_url: https://github.com/262fp/market-cli
+repo_name: 262fp/market-cli
 
 theme:
   name: material
