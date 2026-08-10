@@ -49,13 +49,13 @@ extra_javascript:
 nav:
   - Inicio: index.md
   - Plan de trabajo: plan-trabajo.md
-  - Proyecto Sello:
+  - Guía de Proyecto Sello:
       - Guía del proyecto: proyecto-sello/index.md
-  - Sílabos:
-      - Sílabo 2026-1: silabo_fp_2026_1.md
-      - Sílabo 2026-2: silabo_fp_2026_2.md
+  - Silabos:
+      - Silabo 2026-1: silabo_fp_2026_1.md
+      - Silabo 2026-2: silabo_fp_2026_2.md
   - 1. Estructuras secuenciales y condicionales:
-      - 1 Algoritmos y datos: sesiones/S01_Algoritmos_Datos.md
+      - S1 - Algoritmos y datos: sesiones/S01_Algoritmos_Datos.md
   - Anexos:
       - Guía algoritmo a código: S00_Guia_algoritmo_a_codigo.md
       - Instalación de GraalVM 21: graalvm21_instalacion.md

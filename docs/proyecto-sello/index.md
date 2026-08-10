@@ -1,4 +1,4 @@
-﻿# Proyecto Sello de Fundamentos de Programación
+﻿# Guía del Proyecto Sello de Fundamentos de Programación
 
 ## 1. Propósito
 
@@ -17,6 +17,8 @@ Al finalizar el Proyecto Sello, el estudiante demuestra que puede analizar un pr
 | CE023 | Programación | Evidencia la construcción inicial de una aplicación funcional mediante fundamentos de programación. |
 | CE022 | Ingeniería de la Información | Evidencia manejo básico de datos, persistencia en archivos, consultas y procesamiento simple. |
 | CE024 | Calidad de Software | Evidencia validaciones, pruebas iniciales, documentación, repositorio y sustentación integral. |
+
+Fuente oficial de los códigos: [Transcripción de evidencias por competencia — Ingeniería de Software](https://upeuoficial.github.io/planb/transcripcion/#c-area-de-ingenieria-de-software).
 
 ```text
 Problema -> Algoritmo -> Funciones -> Ciclos -> CRUD en memoria -> Instantánea -> Estructuras -> Sustentación
