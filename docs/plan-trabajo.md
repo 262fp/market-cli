@@ -9,11 +9,9 @@ sílabo (contenido oficial del curso, en `silabo_fp_2026_2.md`).
 - **Formato**: el curso migra de cuadernos Jupyter en Python 3 a guías en
   **Java 21**, escritas como `.md` con la misma estructura de sección
   (Introducción / Explica / Aplica / Crea / Cierre evaluativo) usada en LP2.
-- **S1 y S2**: migradas a Java 21. S1 vive en `sesiones/S01_Algoritmos_Datos.md`
-  (única sesión publicada en el menú, por el reinicio del repo — ver
-  `README.md`/conversación); S2 (`S02_Programacion_Secuencial.md`) sigue
-  escrita y correcta, pero por ahora fuera de `sesiones/` y sin publicar en
-  `mkdocs.yml`.
+- **S1 y S2**: migradas a Java 21 y publicadas en `sesiones/` y en
+  `mkdocs.yml` — `S01_Algoritmos_Datos.md` y
+  `S02_Programacion_Secuencial.md`.
 - **Anexo "Guía algoritmo a código"**: migrado a Java 21. Ver
   `S00_Guia_algoritmo_a_codigo.md`.
 - **S3 en adelante**: pendiente. Los cuadernos `.ipynb` en Python que ya

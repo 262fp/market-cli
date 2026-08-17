@@ -4,7 +4,7 @@
 
 ## Implementación vigente
 
-El sílabo expresa los contenidos sin depender de un lenguaje. El curso se implementa en **Java 21**. Por ahora solo **S1** está publicada (`sesiones/S01_Algoritmos_Datos.md`); S2 (`S02_Programacion_Secuencial.md`) ya está escrita pero fuera del menú por ahora; **S3–S16** están pendientes de elaborar en este formato y se muestran aquí únicamente como referencia de los temas del sílabo.
+El sílabo expresa los contenidos sin depender de un lenguaje. El curso se implementa en **Java 21**. Por ahora **S1** y **S2** están publicadas (`sesiones/S01_Algoritmos_Datos.md`, `sesiones/S02_Programacion_Secuencial.md`); **S3–S16** están pendientes de elaborar en este formato y se muestran aquí únicamente como referencia de los temas del sílabo.
 
 ## Producto del curso
 
