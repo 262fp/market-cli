@@ -4,9 +4,9 @@
 
 Tiempo: 1h 30min (40 min de contexto y propósito + 50 min de presentación del curso y del sílabo).
 
-### 1.1 Contexto
+### 1.1 Presentación de la sesión
 
-Antes de escribir código hay que comprender el problema, identificar los datos necesarios y diseñar un algoritmo. Esta sesión instala Java 21, ejecuta el primer programa y construye las primeras fichas de datos (entidad, variables, tipos) usando el modelo Entrada-Proceso-Salida.
+Antes de cualquier clase, endpoint o base de datos, un programa es solo esto: datos que entran, se transforman y salen — y hace falta representarlos con el tipo correcto. Esta sesión instala el entorno (Java 21), confirma que el ciclo escribir-compilar-ejecutar funciona, y construye las primeras fichas de datos con el modelo Entrada-Proceso-Salida.
 
 Al ser la primera sesión del curso, no hay trabajo de una sesión anterior que revisar; en su lugar, los 50 min adicionales de esta sección se usan para la presentación del curso y del sílabo (docente, evaluación, cronograma de unidades, Proyecto Sello como cierre del semestre). Desde S2, este mismo bloque de tiempo se dedica a revisar el trabajo autónomo de la sesión anterior.
 
