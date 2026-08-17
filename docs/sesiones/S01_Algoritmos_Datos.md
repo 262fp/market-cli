@@ -29,11 +29,13 @@ Programa Java ejecutable que captura, procesa y muestra los datos estructurados 
 
 ### 1.5 Metodología
 
-| Fase | Actividades | Orientaciones | Material |
-|---|---|---|---|
-| Revisión previa individual | Instalar y verificar Java 21 LTS. | Trabajo individual, antes de clase; traer evidencia de `java --version` funcionando. | Guía de instalación Java 21 (3.1). |
-| Clase presencial | Explicación guiada de conceptos (algoritmo, EPS, tipos de datos, variables) y desarrollo de los tres ejercicios guiados. | Trabajo individual en la propia laptop, siguiendo al docente paso a paso; consulta inmediata ante errores de compilación. | Enunciados de los ejercicios, editor de código, terminal. |
-| Evaluación formativa | Verificación en clase de la compilación y ejecución de los tres programas; inicio de la plantilla de evidencia individual. | La evidencia se completa y sustenta de forma individual, fuera del aula, según los criterios mínimos de la sección 4.2. | Plantilla de evidencia individual (4.1), rúbrica de evaluación (5.4). |
+**Tabla 1. Metodología de la sesión**
+
+| Actividades a Realizar en el Periodo | Orientaciones generales (Orientaciones Metodológicas) | Material de estudio recomendado |
+|---|---|---|
+| Revisión previa individual | Instalar y verificar Java 21 LTS. Trabajo individual, antes de clase; traer evidencia de `java --version` funcionando. | Guía de instalación Java 21 (3.1). |
+| Clase presencial | Explicación guiada de conceptos (algoritmo, EPS, tipos de datos, variables) y desarrollo de los tres ejercicios guiados. Trabajo individual en la propia laptop, siguiendo al docente paso a paso; consulta inmediata ante errores de compilación. | Enunciados de los ejercicios, editor de código, terminal. |
+| Evaluación formativa | Verificación en clase de la compilación y ejecución de los tres programas; inicio de la evidencia individual. La evidencia se completa y sustenta de forma individual, fuera del aula, según los criterios mínimos de la sección 4.4. | Indicaciones de entrega (4.3), rúbrica de evaluación (4.6). |
 
 ### 1.6 Motivación de la sesión
 
@@ -41,12 +43,17 @@ Programa Java ejecutable que captura, procesa y muestra los datos estructurados 
 
 Cualquier programa que gestione información real —una persona, un producto, un préstamo— necesita antes que nada representar correctamente **un solo dato**: qué variables necesita, de qué tipo es cada una, y cómo se captura, procesa y muestra. Hoy construimos la ficha más simple posible de un dato del mundo real, con variables y tipos correctos.
 
-Preguntas para los estudiantes:
+**Preguntas de análisis**
 
-1. ¿Por qué un programa necesita distinguir entre texto, número entero y número decimal?
-2. ¿Qué diferencia hay entre escribir un valor directo en el código y pedirlo por teclado?
-3. ¿Qué pasa si intentas sumar un número que en realidad quedó guardado como texto?
-4. ¿Qué otro dato del mundo real, además de un postulante o un producto, podrías representar con variables?
+**Activación de conocimientos previos**
+
+1. ¿Qué otro dato del mundo real, además de un postulante o un producto, podrías representar con variables?
+2. ¿Por qué un programa necesita distinguir entre texto, número entero y número decimal?
+
+**Comprensión de tipos de datos**
+
+1. ¿Qué diferencia hay entre escribir un valor directo en el código y pedirlo por teclado?
+2. ¿Qué pasa si intentas sumar un número que en realidad quedó guardado como texto?
 
 ### 1.7 Ubicación en el curso
 
@@ -56,6 +63,8 @@ Preguntas para los estudiantes:
 - Avance del producto en esta sesión: primeras fichas de datos con variables y tipos correctos; base conceptual para todo el portafolio.
 
 Roadmap del producto de la unidad:
+
+**Figura 1. Roadmap del producto de la unidad**
 
 ```mermaid
 flowchart TB
@@ -92,6 +101,8 @@ Un **algoritmo** es un conjunto ordenado y finito de pasos que permite resolver 
 
 Todo algoritmo organiza la solución en tres partes:
 
+**Figura 2. Estructura Entrada-Proceso-Salida de un algoritmo**
+
 ```mermaid
 flowchart LR
     E[/Entrada/] --> P[Proceso] --> S[/Salida/]
@@ -126,6 +137,8 @@ Fin
 
 **Diagrama de flujo:**
 
+**Figura 3. Diagrama de flujo para sumar dos números**
+
 ```mermaid
 flowchart TD
 inicio([Inicio]) --> entrada[/Leer dos numeros/]
@@ -139,6 +152,8 @@ salida --> fin([Fin])
 ### 2.4 Datos y tipos de datos en Java
 
 Un dato es una representación de información que puede almacenarse y procesarse. En Java, el tipo se declara explícitamente y el compilador lo verifica antes de ejecutar el programa.
+
+**Tabla 2. Tipos de datos primitivos en Java**
 
 | Dato | Tipo Java | Ejemplos |
 |---|---|---|
@@ -200,7 +215,13 @@ En cada ejercicio de este curso se aplican estos pasos antes de programar.
 
 Tiempo: 3h 20min (4 horas académicas de 50 min, en laboratorio).
 
-Hoja de ruta de la sesión práctica:
+**Actividad:** construcción guiada de fichas de datos (postulante, producto, código de postulante) con variables, constantes y entrada por teclado en Java.
+
+**Propósito de la actividad:** aplicar el modelo Entrada-Proceso-Salida para declarar variables y constantes con el tipo correcto, y convertir datos ingresados por teclado antes de operarlos, verificando la compilación y ejecución de cada ejercicio.
+
+**Orientaciones metodológicas:** en el laboratorio, el docente guía la instalación del entorno y la compilación del primer programa, seguida de los tres ejercicios (ficha de postulante, ficha de producto con `Scanner`, y código de postulante con formato exacto) paso a paso frente a la clase; los estudiantes replican cada paso en su propio equipo, verificando la compilación y la ejecución antes de avanzar al siguiente.
+
+**Actividades para realizar:**
 
 - **3.1** Instalar y verificar Java 21 LTS.
 - **3.2** Instalar VS Code (editor recomendado).
@@ -542,23 +563,9 @@ public class CodigoPostulante {
 
 Tiempo: 2h fuera del aula.
 
-Cada estudiante documenta, en Java, tres fichas adicionales a las trabajadas en clase.
+### 4.1 Actividad
 
-### 4.1 Plantilla de evidencia individual
-
-Entrega un PDF con el siguiente nombre:
-
-```text
-S01_FP_ApellidoNombre.pdf
-```
-
-#### 4.1.1 Datos del estudiante
-
-- Nombre:
-- Sesión: S01 - Algoritmos y Datos
-- Link de GitHub:
-
-#### 4.1.2 Trabajo autónomo realizado
+Replicación autónoma del patrón de fichas de datos con variables, constantes y entrada por teclado en Java, aplicado a tres entidades distintas a las trabajadas en clase, documentada en evidencia individual.
 
 Completa y evidencia estas tareas:
 
@@ -566,19 +573,50 @@ Completa y evidencia estas tareas:
 2. Ficha de tu mascota favorita (o una imaginaria), con datos ingresados por teclado: nombre (`String`), especie (`String`), edad (`int`) y peso (`double`).
 3. Un ejercicio nuevo con una entidad de tu elección (un dato real que te interese representar), desarrollado en dos versiones: primero como ficha simple con variables, luego con datos ingresados por teclado. **Este tercer ejercicio es el producto de la sesión.**
 
-#### 4.1.3 Evidencia técnica
+### 4.2 Propósito
 
-Incluye, por cada uno de los tres programas:
+Que cada estudiante demuestre, de forma individual y fuera del aula, que puede reproducir el patrón construido en clase sin el acompañamiento del docente.
 
-- Código fuente completo (`.java`).
-- Captura de la compilación sin errores (`javac`).
-- Captura de la ejecución con datos de prueba (`java`).
+Cada estudiante documenta, en Java, tres fichas de datos adicionales a las trabajadas en clase, eligiendo libremente la entidad del tercer ejercicio.
 
-#### 4.1.4 Error o hallazgo
+### 4.3 Indicaciones
+
+Entrega un PDF con el siguiente nombre:
+
+```text
+S01_FP_ApellidoNombre.pdf
+```
+
+Cada captura de pantalla del informe debe mostrar, sin recortar, el reloj del sistema (fecha y hora) y tu usuario o foto de perfil (Windows, VS Code o navegador) visibles en pantalla — es lo que permite verificar que la evidencia es tuya y que corresponde al momento real de tu trabajo.
+
+#### 4.3.1 Estructura del informe
+
+**Datos del estudiante**
+
+- Nombre:
+- Sesión: S01 - Algoritmos y Datos
+- Link de GitHub:
+
+**Evidencia técnica**
+
+Incluye capturas o salidas con una breve explicación debajo de cada una, organizadas en los mismos 4 bloques de la rúbrica (4.6) — así queda claro qué evidencia corresponde a cada criterio evaluado:
+
+1. *Instalación y ejecución*
+    - Captura de `java --version` y `javac --version` mostrando Java 21.
+    - Captura de la compilación sin errores (`javac`) de las tres fichas.
+    - Captura de la ejecución (`java`) de las tres fichas con datos de prueba.
+2. *Tipos de datos y variables*
+    - Código fuente completo (`.java`) de las tres fichas, con variables y constantes correctamente tipadas.
+3. *Entrada por teclado y conversión*
+    - Código y captura de ejecución de la ficha de mascota y de la segunda versión de la entidad propia, mostrando la conversión de tipos con `Integer.parseInt()`/`Double.parseDouble()`.
+4. *Entidad propia*
+    - Código y capturas de las dos versiones (variables directas y datos por teclado) de la entidad elegida en el ejercicio 3, con una breve justificación de por qué se eligió.
+
+**Error o hallazgo**
 
 Describe un error de compilación o de conversión de tipos que hayas enfrentado y cómo lo resolviste.
 
-#### 4.1.5 Reflexión técnica breve
+**Reflexión técnica breve**
 
 Responde en 5 a 8 líneas:
 
@@ -588,7 +626,7 @@ y lo que conoces de otros lenguajes sin tipos declarados? ¿Qué ventaja o
 dificultad te generó tener que declarar el tipo de cada variable?
 ```
 
-### 4.2 Criterios mínimos de aceptación
+### 4.4 Criterios mínimos de aceptación
 
 La evidencia individual se considera completa si:
 
@@ -598,33 +636,12 @@ La evidencia individual se considera completa si:
 - Las variables tienen nombres claros y el tipo correcto para el dato que guardan.
 - Las constantes usan `final` y mayúsculas.
 - La entidad del ejercicio 3 está bien definida y justificada por el propio estudiante.
+- Cada captura de la evidencia técnica muestra el reloj del sistema y el usuario/perfil visible, sin recortar.
+- Las fechas y horas de las capturas son coherentes con el historial de commits de su repositorio en GitHub.
+- Incluye un error o hallazgo técnico diagnosticado.
+- Incluye la reflexión técnica breve solicitada.
 
-## 5. Cierre evaluativo
-
-Tiempo: 10 min.
-
-### 5.1 Resultados esperados
-
-Al finalizar la sesión, el estudiante debe demostrar que:
-
-- Instala y verifica Java 21 LTS de forma reproducible.
-- Compila y ejecuta un programa Java desde la terminal (`javac` / `java`).
-- Declara variables con el tipo correcto según el dato (`int`, `double`, `String`, `boolean`).
-- Declara constantes con `final`.
-- Lee datos por teclado con `Scanner` y los convierte al tipo correcto antes de operarlos.
-- Aplica el modelo Entrada-Proceso-Salida para representar y resolver un problema simple.
-
-### 5.2 Evidencia del producto de sesión
-
-Cada estudiante entrega un PDF individual siguiendo la plantilla de la sección 4.1.
-
-Nombre del archivo:
-
-```text
-S01_FP_ApellidoNombre.pdf
-```
-
-### 5.3 Preguntas de defensa y reflexión
+### 4.5 Preguntas de defensa
 
 1. ¿Qué diferencia hay entre declarar una variable y asignarle un valor?
 2. ¿Por qué un dato ingresado por `Scanner` siempre llega como `String`, aunque represente un número?
@@ -632,16 +649,47 @@ S01_FP_ApellidoNombre.pdf
 4. ¿Cuándo conviene usar `final` y cuándo una variable normal?
 5. ¿Por qué el código de postulante debe conservar el puesto como `String` y no como `int`?
 
-### 5.4 Rúbrica de evaluación
+### 4.6 Rúbrica de evaluación
 
-| Dimensión | Peso | 3 - Logro destacado | 2 - Logro | 1 - Proceso | 0 - Inicio | Puntuación obtenida |
+**Tabla 3. Rúbrica de evaluación**
+
+| Criterio | Peso (%) | A (20 pts) | B (15 pts) | C (10 pts) | D (5 pts) | Nivel obtenido |
 |---|---:|---|---|---|---|---:|
-| 1. Instalación y ejecución | 2 | Java 21 verificado y programas compilan/ejecutan sin errores. | Java 21 instalado, ejecución con detalles menores. | Instalación o ejecución incompleta. | Los programas no compilan. | |
-| 2. Tipos de datos y variables | 2 | Tipos correctos en todos los casos, nombres claros, constantes bien usadas. | Tipos y nombres correctos con detalles menores. | Uso parcial o inconsistente de tipos. | No declara tipos ni variables correctamente. | |
-| 3. Entrada por teclado y conversión | 2 | `Scanner` y conversión de tipos aplicados correctamente en todos los ejercicios. | Aplicado con detalles menores. | Conversión incompleta o con errores. | No usa `Scanner` ni convierte tipos. | |
-| 4. Entidad propia | 2 | Entidad clara, bien justificada, ambas versiones completas. | Entidad coherente, alguna versión incompleta. | Entidad poco clara o versiones muy básicas. | No presenta producto propio. | |
-| 5. Orden y reflexión | 1 | Evidencia ordenada y reflexión técnica clara. | Evidencia suficiente y reflexión comprensible. | Evidencia incompleta o reflexión superficial. | Evidencia desordenada o sin reflexión. | |
+| 1. Instalación y ejecución* | 25 | Java 21 verificado y las tres fichas compilan y ejecutan sin errores. | Java 21 instalado, ejecución de las tres fichas con detalles menores. | Instalación o ejecución incompleta en alguna de las tres fichas. | Las fichas no compilan. | |
+| 2. Tipos de datos y variables* | 25 | Tipos correctos en las tres fichas, nombres claros y constantes bien usadas. | Tipos y nombres correctos con detalles menores. | Uso parcial o inconsistente de tipos en alguna ficha. | No declara tipos ni variables correctamente. | |
+| 3. Entrada por teclado y conversión* | 25 | `Scanner` y conversión de tipos aplicados correctamente en los ejercicios que lo requieren (ficha de mascota y segunda versión de la entidad propia). | Aplicado con detalles menores. | Conversión incompleta o con errores. | No usa `Scanner` ni convierte tipos. | |
+| 4. Entidad propia* | 25 | Entidad clara, bien justificada, ambas versiones (variables directas y datos por teclado) completas. | Entidad coherente, alguna versión incompleta. | Entidad poco clara o versiones muy básicas. | No presenta producto propio. | |
 
-Puntuación acumulada = suma de (`Peso` * `Puntuación obtenida`) = ____.
+\* Agregado manual.
 
-Nota final = (`Puntuación acumulada` / 27) * 20 = ____.
+Nota final = suma de (`Peso` / 100 × `Puntos del nivel obtenido`) = ____ / 20.
+
+Para usar la rúbrica con IA, solicita:
+
+```text
+Evalúa el PDF usando la rúbrica de la sesión.
+Para cada criterio selecciona el nivel obtenido usando la escala A=20, B=15, C=10, D=5 puntos.
+Justifica brevemente cada nivel asignado.
+Verifica que cada captura muestre reloj del sistema y usuario/perfil visible, y que las fechas sean coherentes con el historial de commits de GitHub. Si falta esta evidencia o hay inconsistencias, indícalo explícitamente antes de calificar.
+Calcula la nota final con la fórmula: suma de (Peso/100 × Puntos del nivel obtenido), directamente sobre 20.
+Indica 2 fortalezas y 2 recomendaciones.
+```
+
+## 5. Cierre
+
+Tiempo: 5 min.
+
+**Resumen breve:** hoy se construyeron las primeras fichas de datos en Java, aplicando el modelo Entrada-Proceso-Salida con variables, constantes y tipos correctos — la base conceptual para todo el portafolio de la Unidad 1.
+
+**Dinámica participativa:** en una ronda rápida, cada estudiante comparte en una frase qué entidad eligió para su ejercicio 3 (la entidad propia) y por qué.
+
+**Metacognición:** cada estudiante responde en voz alta o por escrito: ¿qué parte de la sesión te costó más entender, y cómo la resolviste?
+
+**Proyección:** las variables, tipos y constantes de hoy son la base directa de S2 (programación secuencial), que opera sobre estos mismos datos; en un contexto profesional real, cualquier sistema que gestione información real —personas, productos, pagos— parte de este mismo ejercicio: representar correctamente un dato antes de procesarlo.
+
+## Bibliografía
+
+1. Eclipse Adoptium. (2024). *Temurin releases*. Eclipse Foundation. https://adoptium.net/
+2. Oracle Corporation. (2024). *Java SE 21 documentation*. https://docs.oracle.com/en/java/javase/21/
+3. Oracle Corporation. (2024). *Class Scanner (Java SE 21 & JDK 21)*. https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Scanner.html
+4. Microsoft. (2024). *Visual Studio Code documentation*. https://code.visualstudio.com/docs
