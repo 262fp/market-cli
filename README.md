@@ -4,7 +4,7 @@ Material del curso de Fundamentos de Programación 2026-2 de la Universidad Peru
 
 ## Implementación vigente
 
-El curso se implementa en **Java 21**. El sílabo mantiene los temas independientes del lenguaje. Las guías de sesión se publican como páginas `.md` en `docs/sesiones/`; por ahora están migradas **S1** y **S2**. Los cuadernos en Python de S3 a S16 (`docs/S03_*.ipynb` … `docs/S16_*.ipynb`) se conservan como referencia hasta reescribir cada sesión en Java (ver `docs/plan-trabajo.md`).
+El curso se implementa en **Java 21**. El sílabo mantiene los temas independientes del lenguaje. Las guías de sesión se publican como páginas `.md` en `docs/sesiones/`; por ahora están migradas **S1** y **S2**. Los cuadernos en Python de S3 a S16 (`docs/S03_*.ipynb` … `docs/S16_*.ipynb`) se publican en el menú, marcados "(Python)", como referencia hasta reescribir cada sesión en Java (ver `docs/plan-trabajo.md`).
 
 ## Estructura
 

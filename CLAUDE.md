@@ -19,10 +19,10 @@ No es un monorepo: todo lo que hay bajo la raíz pertenece a FP.
   explícito). `silabo_fp_2026_1.md` es el ciclo anterior y
   `silabo_fp_2026_2_respaldo_20260721.md` un respaldo; no confundirlos.
 - `docs/sesiones/S0X_*.md`: guías de sesión ya migradas a Java 21 (hoy S01
-  y S02). Son las únicas publicadas en la navegación de `mkdocs.yml`.
+  y S02), publicadas en la navegación de `mkdocs.yml` dentro de su unidad.
 - `docs/S03_*.ipynb` … `docs/S16_*.ipynb`: cuadernos en Python de la
-  versión anterior. Se conservan fuera de la navegación como referencia
-  del alcance y los ejercicios; no se traducen literal al migrar.
+  versión anterior. Se publican en el menú marcados "(Python)" como
+  referencia del alcance y los ejercicios; no se traducen literal al migrar.
 - `docs/plan-trabajo.md`: rastreador vivo de la migración (estado por
   sesión y procedimiento). Actualizarlo al terminar cada sesión.
 - `docs/index.md`: resumen de unidades y sesiones con evidencia por sesión.

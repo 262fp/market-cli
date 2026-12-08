@@ -15,8 +15,8 @@ sílabo (contenido oficial del curso, en `silabo_fp_2026_2.md`).
 - **Anexo "Guía algoritmo a código"**: migrado a Java 21. Ver
   `S00_Guia_algoritmo_a_codigo.md`.
 - **S3 en adelante**: pendiente. Los cuadernos `.ipynb` en Python que ya
-  existían (`S03_*.ipynb` … `S16_*.ipynb`) se conservan sin publicar en la
-  navegación — no se borraron a propósito, quedan como referencia del
+  existían (`S03_*.ipynb` … `S16_*.ipynb`) se publican en la navegación
+  marcados "(Python)" — no se borraron a propósito, quedan como referencia del
   alcance y los ejercicios de cada sesión al momento de reescribirlos en
   Java.
 - **Código de referencia del Proyecto Sello** (`market-cli-final/App.java` y

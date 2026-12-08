@@ -51,12 +51,29 @@ nav:
   - Inicio: index.md
   - Guía de Proyecto Sello:
       - Guía del proyecto: proyecto-sello/index.md
+      - Productos por unidad: productos.md
   - Silabos:
       - Silabo 2026-1: silabo_fp_2026_1.md
       - Silabo 2026-2: silabo_fp_2026_2.md
   - 1. Estructuras secuenciales y condicionales:
       - S1 - Algoritmos y datos: sesiones/S01_Algoritmos_Datos.md
       - S2 - Programación secuencial: sesiones/S02_Programacion_Secuencial.md
+      - S3 - Programación condicional (Python): S03_Programacion_Condicional.ipynb
+      - S4 - Funciones y TDD (Python): S04_Funciones_TDD.ipynb
+      - S5 - Evaluación de la Unidad I (Python): S05_Evaluacion_Unidad_1.ipynb
+  - 2. Estructuras repetitivas y operaciones algorítmicas:
+      - S6 - Estructuras repetitivas definidas (Python): S06_Estructuras_Repetitivas_Definidas.ipynb
+      - S7 - Estructuras repetitivas condicionales (Python): S07_Estructuras_Repetitivas_Condicionales.ipynb
+      - S8 - Ciclos, recursividad y procesamiento (Python): S08_Ciclos_Recursividad_Procesamiento.ipynb
+      - S9 - Operaciones con arreglos (Python): S09_Operaciones_Arreglos.ipynb
+      - S10 - Refactorización, optimización y persistencia (Python): S10_Refactorizacion_Optimizacion_Persistencia.ipynb
+      - S11 - Evaluación de la Unidad II (Python): S11_Evaluacion_Unidad_2.ipynb
+  - 3. Estructuras de datos e integración del producto:
+      - S12 - Estructuras de datos estáticas (Python): S12_Estructuras_Datos_Estaticas.ipynb
+      - S13 - Estructuras dinámicas lineales (Python): S13_Estructuras_Dinamicas_Lineales.ipynb
+      - S14 - Árboles y grafos (Python): S14_Arboles_Grafos.ipynb
+      - S15 - Sustentación del Proyecto Sello (Python): S15_Sustentacion_Proyecto_Integrador.ipynb
+      - S16 - Evaluación final (Python): S16_Evaluacion_Final.ipynb
   - Anexos:
       - Guía algoritmo a código: S00_Guia_algoritmo_a_codigo.md
       - Instalación de GraalVM 21: graalvm21_instalacion.md
